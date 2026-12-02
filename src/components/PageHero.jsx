@@ -8,7 +8,7 @@ export default function PageHero({ lines, text, image, crumb }) {
         <section className="relative isolate flex min-h-[360px] items-end overflow-hidden rounded-b-[2.25rem] bg-night md:h-[38vh] md:rounded-b-[4rem]">
 
             <motion.img
-                src="/assets/images/hero.png"
+                src="/assets/images/pageHero.png"
                 alt="Pearl White Hair Studio"
                 initial={{ scale: 1.06 }}
                 animate={{ scale: 1 }}
@@ -35,12 +35,12 @@ export default function PageHero({ lines, text, image, crumb }) {
                         as="h1"
                         lines={lines}
                         italicLast
-                        className="max-w-3xl text-[2rem] leading-[1.08] tracking-tight text-white sm:text-[2.75rem] md:text-[3.5rem]"
+                        className="max-w-3xl text-[1.5rem] leading-[1.08] tracking-tight text-white sm:text-[1.75rem] md:text-[2.25rem]"
                     />
 
                     <Fade
                         delay={0.3}
-                        className="max-w-sm text-[15px] leading-relaxed text-white/80 md:pb-2"
+                        className="max-w-sm text-[12px] leading-relaxed text-white/80 md:pb-2"
                     >
                         <p>{text}</p>
                     </Fade>
