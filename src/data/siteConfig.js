@@ -15,6 +15,9 @@ export const siteConfig = {
 
     email: "info@pearlwhite.in",
     website: "https://www.pearlwhite.in",
+    instagram: "https://www.instagram.com/pearlwhite_hairstudio/",
+    facebook: "https://www.facebook.com/pearlwhitemakeupstudio",
+    youtube: "https://www.youtube.com/@PearlWhiteHairStudio",
 };
 
 export const navigation = [

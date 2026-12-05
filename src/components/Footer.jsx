@@ -22,9 +22,9 @@ import { Container } from "../lib/ui";
 
 export default function Footer() {
     const socialLinks = [
-        { icon: Instagram, label: "Instagram", href: "#" },
-        { icon: Facebook, label: "Facebook", href: "#" },
-        { icon: Youtube, label: "YouTube", href: "#" },
+        { icon: Instagram, label: "Instagram", href: siteConfig.instagram },
+        { icon: Facebook, label: "Facebook", href: siteConfig.facebook },
+        { icon: Youtube, label: "YouTube", href: siteConfig.youtube },
     ];
 
     return (
